@@ -1,5 +1,5 @@
 feedparser
-python-dotenv==0.20.0
+python-dotenv==1.2.2
 requests
 chardet
 confluent_kafka
